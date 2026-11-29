@@ -21,3 +21,11 @@ All displayed investigation data is synthetic.
 Copyright © 2026 BT Security LLC.
 
 All rights reserved.
+
+## Proposed Architecture
+
+![Proposed Architecture](screenshots/proposed-architecture.png)
+
+The diagram illustrates the proposed software architecture.
+All components and integrations are currently planned
+and subject to development and security validation.
